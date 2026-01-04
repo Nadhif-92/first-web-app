@@ -1,0 +1,38 @@
+body {
+    background-color: #4B88A7;
+}
+
+.title{
+    color: #ffffff;
+    font-size: 50px;
+    margin: 20px;
+    font-weight: 600;
+    justify-content: center; 
+    display: flex;
+    font-family: "Poppins", sans-serif;
+}
+
+.scan {
+    background-color: #D9D9D9;
+    width: 350px;
+    height: 350px;
+    margin: 20px auto;
+}
+
+.mark {
+    background-color: #C9F7FF;
+    width: 318px;
+    height: 76px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mark p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    margin-left: 5px;
+    color: #000;
+}
