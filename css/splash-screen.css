@@ -19,6 +19,7 @@ body {
     color: #fff;
     font-weight: 600;
     animation: scaleIn 1s ease;
+    text-decoration: none;
 }
 
 @keyframes scaleIn {
