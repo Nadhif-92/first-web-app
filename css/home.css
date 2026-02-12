@@ -1,0 +1,220 @@
+.bg{
+    background-color: #4B88A7;
+}
+
+.title{
+    color: #ffffff;
+    font-family: Hammersmith One;
+    font-size: 40px;
+}
+
+.greet{
+    color: #000;
+    font-family: Hammersmith One;
+    font-size: 32px;
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+}
+
+.box1{
+    background-color: #BCD7D2 ;
+}
+body {
+  /* display : flex; */
+  font-family: Arial, sans-serif;
+  justify-content: center;
+  background-color: #ffffff;
+}
+
+/* Card utama */
+.account-card {
+  display: flexbox;
+  justify-content: center;
+
+  height: 155px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  align-items: center;
+}
+
+/* Header */
+.card-header {
+  background-color: #BCD7D2;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.label {
+  font-size: 12px;
+  color: #1f2933;
+}
+
+.account-number {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.header-icons i {
+  font-size: 18px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+/* Body */
+.card-body {
+  background-color: #ffffff;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Balance */
+.balance-title {
+  font-size: 14px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.balance-amount {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 6px 0;
+}
+
+.points {
+  font-size: 13px;
+  color: #374151;
+}
+
+/* Actions */
+.action-section {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.action i {
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+.send-card {
+    border-radius: 15px;
+    background-color: #C9F7FF;
+    width: 400px;
+    height: 254px;
+    justify-content: center;
+    margin-top: 45px;
+    margin-bottom: 100px;
+}
+
+.history-card {
+    border-radius: 15px;
+    background-color: #C9F7FF;
+ 
+    height: 210px;
+    justify-content: center;
+    margin-top: 45px;
+    margin-bottom: 20px;
+}
+
+.history-card p {
+    margin: 10px;
+    padding-left: 5px;
+    font-size: 20px;
+    color: #000;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.card-title {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-button {
+    width: 135px;
+    height: 30px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    margin-right: 10px;
+    margin-top: 5px;
+    display: flex;
+    flex-direction: row;
+}
+
+.card-button p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    margin-left: 1px;
+    margin-top: 4px;
+}
+
+.bi-arrow-right-short {
+    font-size: 30px;
+    margin-top: 1px;
+    color: #000;
+}
+
+.favorite-items {
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+    justify-content: center;
+}
+
+.item {
+    width: 77px;
+    height: 82px;
+    border-radius: 10px;
+    background-color: #9FCAE0;
+}
+
+.history-items {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px;
+    justify-content: center;
+}
+
+.history-items div {
+    width: 380px;
+    height: 45px;
+    border-radius: 10px;
+    background-color: #9FCAE0;
+}
+
+
+.bottom-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    background-color: #E6F4F1;
+    height: 67px;
+    width: 100%;
+    justify-content: center;
+    display: flex;
+    gap: 20%;
+}
+
+.bottom-bar i {
+    font-size: 50px;
+    color: #000;
+    margin: 10px;
+}

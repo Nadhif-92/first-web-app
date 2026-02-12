@@ -1,0 +1,34 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #C9F7FF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #4B88A7;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    font-size: 50px;
+    align-items: center;
+    color: #fff;
+    font-weight: 600;
+    animation: scaleIn 1s ease;
+    text-decoration: none;
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

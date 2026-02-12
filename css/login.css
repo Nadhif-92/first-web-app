@@ -1,0 +1,55 @@
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+.title{
+    color: #ffffff;
+    font-size: 50px;
+    margin: 20px;
+    font-weight: 600;
+    justify-content: center; 
+    display: flex;
+}
+
+.greet{
+    color: #000;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+    font-weight: 500;
+}
+
+.login-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    padding: 25px;
+}
+
+.input-group {
+    background-color: #d9d9d9;
+    border-radius: 10px;
+    height: 59px;
+    width: 242px;
+    font-size: 24px;
+    color:#000;
+}
+
+.button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    padding: 25px;
+}
+
+.button button {
+    background-color: #364954;
+    border-radius: 10px;
+    height: 59px;
+    width: 242px;
+    font-size: 24px;
+    color:#F0FBFF;
+}
